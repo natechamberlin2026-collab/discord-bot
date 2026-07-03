@@ -1,0 +1,46 @@
+{
+  "name": "discord-bot-portfolio",
+  "version": "1.0.0",
+  "description": "Production-ready Discord.js v14 TypeScript bot template for portfolio",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "deploy:commands": "tsx src/deploy-commands.ts",
+    "db:init": "tsx src/database/init.ts"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "discord.js",
+    "typescript",
+    "template",
+    "portfolio"
+  ],
+  "author": "Alfredo",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "better-sqlite3": "^9.4.3",
+    "pino": "^8.19.0",
+    "pino-pretty": "^10.3.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/better-sqlite3": "^7.6.8",
+    "typescript": "^5.4.5",
+    "tsx": "^4.7.1",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.8.0",
+    "@typescript-eslint/parser": "^7.8.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
